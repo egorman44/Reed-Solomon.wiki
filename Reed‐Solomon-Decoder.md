@@ -44,4 +44,4 @@ $$S_j = e(\alpha^j)$$
 
 The calculated syndrome is a direct result of the error polynomial. If all syndromes $S_j$ are zero, it indicates that no errors occurred during transmission.
 
-https://github.com/egorman44/Reed-Solomon/blob/main/images/reed_solomon-RsSyndPolyEval.drawio.svg
+![](https://github.com/egorman44/Reed-Solomon/blob/main/images/reed_solomon-RsSyndPolyEval.drawio.svg)
